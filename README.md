@@ -1,4 +1,4 @@
-# ECHO_BREACH: The Signal Cartel
+# ECHOBREACH: The Signal Cartel
 
 > **An Acoustic Cyber-Warfare Simulator**
 

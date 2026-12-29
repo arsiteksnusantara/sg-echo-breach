@@ -5,6 +5,7 @@
 Retro hacking simulator set in alternate 1998. Infiltrate corporate networks that transmit data through encoded sound-wave frequencies (**Acoustic Mesh**) instead of fiber optics. You are a **Phreaker** with access to **ECHO-OS** — track spectrum anomalies, decrypt secrets from sound waves, and bring down The Signal Cartel before Tracers find you.
 
 ---
+<img width="944" height="500" alt="image" src="https://github.com/user-attachments/assets/a6490289-e40b-4c30-9009-53c348499474" />
 
 ## 🎮 Gameplay
 

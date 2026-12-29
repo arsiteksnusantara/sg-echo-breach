@@ -1,4 +1,7 @@
 # ECHOBREACH: The Signal Cartel
+![Lazarus Supported](https://img.shields.io/badge/Lazarus-Supported-blue.svg)
+![FPC Supported](https://img.shields.io/badge/FPC-Supported-yellow.svg)
+![BGRABitmap](https://img.shields.io/badge/Dependency-BGRABitmap-brightgreen.svg)
 
 > **An Acoustic Cyber-Warfare Simulator**
 

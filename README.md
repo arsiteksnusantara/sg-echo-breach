@@ -42,16 +42,6 @@ Multi-tasking between visual analysis and text commands:
 
 ---
 
-## ⚠️ Risk Mitigation
-
-1. **DSP ↔ UI Sync** — Decimation + lock-free ring buffer; `TFastLineSeries`; `TThread.Queue` instead of `TTimer`
-2. **BGRABitmap CPU Load** — Pre-rendered blur cache for glassmorphism; `InvalidateRect` region updates; optional BGRAOpenGL fragment shader
-3. **Event-Loop Blocking** — Full async mORMot invocation + Pub/Sub pattern with `Synchronize`
-4. **Command Parser** — State-machine Lexer + Command Pattern (`TCustomTerminalCommand`); hybrid storage (Generics in-memory + SQLite3 auto-save every 30s)
-5. **Cross-Platform / High-DPI** — LCL Hi-DPI scaling, `Anchors`/`Align`/`TFlowPanel`; dynamic library loading (`LoadLibrary`/`dlopen`)
-
----
-
 ## BUILDING FROM SOURCE
 
 1. Ensure **Lazarus IDE** and the **Free Pascal Compiler (FPC)** are installed.

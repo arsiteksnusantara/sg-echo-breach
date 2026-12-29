@@ -52,8 +52,14 @@ Multi-tasking between visual analysis and text commands:
 
 ---
 
-## 📄 License
+## BUILDING FROM SOURCE
 
-GPL 3 License — see `LICENSE` for details.
+1. Ensure **Lazarus IDE** and the **Free Pascal Compiler (FPC)** are installed.
+2. Open `EchoBreach.lpi` in Lazarus.
+3. Select **Run → Cleanup and Build** (`Shift + F9`), or press **Run** (`F9`).
 
-**ARSITEKS** — *"Welcome to the Network, Operator."*
+
+## License
+
+This project is licensed under the GNU General Public License v3.0 — see the [LICENSE](LICENSE) file for details.  
+*(Note: `BASS` audio library is subject to its own licensing terms by Un4seen Developments.)*
